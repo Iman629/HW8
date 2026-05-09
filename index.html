@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tech Gadget Advertisement</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:rgb(138, 138, 254);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:20px;
+    }
+
+    .grid{
+      width:1000px;
+      display:grid;
+      grid-template-columns:2fr 1fr;
+      gap:15px;
+    }
+
+    .card{
+      border-radius:20px;
+      overflow:hidden;
+      padding:20px;
+    }
+
+    /* TOP LEFT */
+    .main{
+      background:rgb(37, 37, 94);
+      color:white;
+    }
+
+    .main h1{
+      padding-top: 20px;
+      font-size:50px;
+      margin-bottom:15px;
+      text-align: center;
+     
+    }
+
+    .main p{
+      font-size:25px;
+      text-align: center;
+    }
+
+    /* TOP RIGHT IMAGE */
+    .phone{
+      background:url(Phone.jpg);
+      background-position:center;
+      background-size: cover;
+      min-height:320px;
+    }
+
+    /* BOTTOM SECTION */
+    .bottom{
+      grid-column:1/3;
+      display:grid;
+      grid-template-columns:1fr 1fr 1fr;
+      gap:15px;
+    }
+
+    /* LEFT IMAGE */
+    .watch{
+      background:url(Watch.jpg);
+      background-position:center;
+      background-size: cover;
+      min-height:250px;
+    }
+
+    /* CENTER TEXT */
+    .features{
+      background:#1f1f1f;
+      color:white;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      font-size:28px;
+      line-height:1.7;
+    }
+
+    .features span{
+      color:#00c2ff;
+      font-weight:bold;
+    }
+
+    /* RIGHT CTA */
+    .cta{
+      background:#202d3d;
+      color:#f3f6f7;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      font-size:35px;
+      font-weight:bold;
+    }
+
+    /* MOBILE */
+    @media(max-width:800px){
+
+      .grid{
+        grid-template-columns:1fr;
+      }
+
+      .bottom{
+        grid-template-columns:1fr;
+      }
+
+      .main h1{
+        font-size:40px;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="grid">
+
+    <div class="card main">
+      <h1>Power Fast ,Think Smart</h1>
+
+      <p>
+        Next-generation gadgets designed for<br> speed,<br>
+        creativity,<br> and everyday performance.
+      </p>
+    </div>
+    
+    <div class="card phone"></div>
+
+    <div class="bottom">
+      <div class="card watch"></div>
+
+      <div class="card features">
+        <div>⚡ Ultra Speed</div>
+        <div>🔋 All-Day Battery</div>
+        <div><span>5G</span> Connectivity</div>
+        <div>🎧 Smart Audio</div>
+      </div>
+      <div class="card cta">
+        Upgrade<br>Your Tech
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
